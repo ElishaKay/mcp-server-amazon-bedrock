@@ -14,6 +14,10 @@ A Model Control Protocol (MCP) server that integrates with Amazon Bedrock's Nova
 - Deterministic image generation with seed control
 - Robust input validation and error handling
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/amazon-bedrock-nova-canvas).
+
 ## Prerequisites
 
 1. Active AWS account with Amazon Bedrock and Nova Canvas model access
